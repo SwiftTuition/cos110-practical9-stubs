@@ -1,0 +1,26 @@
+{
+    "name": "COS 110 Practical 9 Environment",
+    "image": "mcr.microsoft.com/devcontainers/cpp:ubuntu",
+    "features": {
+        "ghcr.io/devcontainers/features/common-utils:2": {}
+    },
+    "postCreateCommand": "sudo apt-get update && sudo apt-get install -y make valgrind g++",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-vscode.cpptools",
+                "ms-vscode.makefile-tools"
+            ],
+            "settings": {
+                "C_Cpp.default.cppStandard": "c++98",
+                "C_Cpp.default.compilerPath": "/usr/bin/g++",
+                "files.associations": {
+                    "*.h": "cpp",
+                    "*.cpp": "cpp"
+                }
+            }
+        }
+    },
+    "forwardPorts": [],
+    "remoteUser": "vscode"
+}

@@ -1,0 +1,24 @@
+# Compiled binaries
+main
+*.o
+*.out
+
+# Coverage files (from gcov)
+*.gcov
+*.gcda
+*.gcno
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+temp/
